@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appName": "Product Catalog",
+  "products": "Products",
+  "favorites": "Favorites",
+  "searchProducts": "Search products...",
+  "productDetail": "Product Detail",
+  "noProducts": "No products found",
+  "noFavorites": "No favorites yet",
+  "errorMessage": "Something went wrong",
+  "retry": "Try again",
+  "price": "Price",
+  "rating": "Rating",
+  "description": "Description",
+  "discount": "Discount",
+  "stock": "Stock",
+  "category": "Category",
+  "addToFavorites": "Add to favorites",
+  "removeFromFavorites": "Remove from favorites",
+  "allCategories": "All"
+}

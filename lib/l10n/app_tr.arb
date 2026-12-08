@@ -1,0 +1,21 @@
+{
+  "@@locale": "tr",
+  "appName": "Ürün Kataloğu",
+  "products": "Ürünler",
+  "favorites": "Favoriler",
+  "searchProducts": "Ürün ara...",
+  "productDetail": "Ürün Detayı",
+  "noProducts": "Ürün bulunamadı",
+  "noFavorites": "Henüz favori ürün yok",
+  "errorMessage": "Bir hata oluştu",
+  "retry": "Tekrar dene",
+  "price": "Fiyat",
+  "rating": "Puan",
+  "description": "Açıklama",
+  "discount": "İndirim",
+  "stock": "Stok",
+  "category": "Kategori",
+  "addToFavorites": "Favorilere ekle",
+  "removeFromFavorites": "Favorilerden çıkar",
+  "allCategories": "Tümü"
+}
