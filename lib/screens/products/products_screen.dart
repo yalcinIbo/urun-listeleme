@@ -90,7 +90,7 @@ class _ProductsScreenState extends ConsumerState<ProductsScreen> {
             onPressed: () {
               context.pushNamed(RouteNames.favorites);
             },
-            icon: const Icon(Icons.favorite_border),
+            icon: const Icon(Icons.favorite),
           ),
         ],
       ),
