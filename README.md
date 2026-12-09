@@ -175,7 +175,11 @@ Son analiz sonucu:
 ```text
 No issues found!
 ```
+## Yapay Zekâ Kullanımı
 
+Geliştirme sürecinde yapay zekâdan teknik danışmanlık, alternatif çözüm yaklaşımlarının değerlendirilmesi,
+kod örnekleri, test senaryoları ve hata çözümü konularında yardımcı araç olarak yararlanılmıştır.
+Mimari kararlar, kodların projeye entegrasyonu ve doğrulama süreçleri tarafımdan gerçekleştirilmiştir.
 ## Geliştirici
 
 **İbrahim Halil Yalçın**
